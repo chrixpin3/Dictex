@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <nav>
+    <ul>
+      <li><a href="#" id="info">📑 Info</a></li>
+      <li><a href="#" id="help">🧰 Help</a></li>
+      <li><a href="#" id="cont">☎ Contact Us</a></li>
+    </ul>
+  </nav>
+<script>
+  let info = document.getElementById('info');
+  let help = document.getElementById('help');
+  let cont = document.getElementById('cont');
+  info.addEventListener('click', function() {
+   alert("Dictex is a dictionary application that provides meanings and explanations for words in English. It is designed to help users understand the language better and improve their vocabulary. The app is user-friendly and accessible to everyone.");
+  });
+
+  help.addEventListener('click', function() {
+   alert("If you need help using Dictex, you can refer to the user guide available on our website. For any technical issues, please contact our support team at")
+  });
+
+   cont.addEventListener('click', function() {
+    alert("You can contact us via email at:\n\nchrispinisezerano@gmail.com\n\nClick OK to open Gmail and compose a message.");
+    window.open("mailto:chrispinisezerano@gmail.com", "_blank");
+  });
+</script>
+
+</body>
+</html>

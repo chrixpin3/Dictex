@@ -1,53 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
+ <meta charset="UTF-8" />
   <title>Dictex Intro</title>
   <style>
     body {
-        height: auto;
+        height: 2cm;
       margin: 0;
       padding: 0;
       background-color: rgb(4, 85, 15);
       font-family: Arial, sans-serif;
       overflow-y:scroll;
     }
-    nav {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 5cm;
-      height: 20cm;
-      background-color: rgb(3, 50, 1);
-      padding-top: 2cm;
-      z-index: 10;
-      opacity: 0;
-      animation: fadeIn 2s forwards;
-      animation-delay: 5s;
-    }
-
-    nav ul {
-      padding: 0;
-    }
-
-    nav ul li {
-      list-style: none;
-      margin: 20px;
-      color: white;
-      font-size: 20px;
-    }
-
-    nav ul li a {
-      text-decoration: none;
-      color: white;
-    }
-
-    nav ul li a:hover {
-      color: lime;
-      font-weight: bold;
-    }
-
-
+   
     .line {
       position: absolute;
       top: 40%;
@@ -198,34 +163,58 @@
       padding-left: 20px;
     }
 
-    footer {
-      position: relative;
-      margin-top: 20cm;
-      margin-left: 15cm;
-      margin-bottom: 0px;
-      color: white;
-      font-size: 16px;
-      opacity: 0;
-      animation: fadeIn 0.5s forwards;
-      animation-delay: 5s;
-    }
 
     @keyframes fadeIn {
       to {
         opacity: 1;
       }
     }
+    
+nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 5cm;
+      height: 20cm;
+      background-color: rgb(3, 50, 1);
+      padding-top: 2cm;
+      z-index: 10;
+      opacity: 0;
+      animation: fadeIn 2s forwards;
+      animation-delay: 5s;
+    
+    }
+
+    nav ul {
+      padding: 0;
+    }
+
+    nav ul li {
+      list-style: none;
+      margin: 20px;
+      color: white;
+      font-size: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+    }
+
+    nav ul li a:hover {
+      color: lime;
+      font-weight: bold;
+    }
+
+
+  
   </style>
+  <link id="favi" rel="icon" href="{{ url_for('static', filename='navicon.ico') }}" type="image/x-icon" style="width:48px; height:48px; border-radius:50%;" />
+  
 </head>
 <body>
+  {% include 'navbar.html' %}
 
-  <nav>
-    <ul>
-      <li><a href="#">📑 Info</a></li>
-      <li><a href="#">🧰 Help</a></li>
-      <li><a href="#">☎ Contact Us</a></li>
-    </ul>
-  </nav>
 
   <div class="line"></div>
 
@@ -250,11 +239,7 @@
     <div id="results"></div>
   </div>
 
-  <footer>
-    All rights reserved 😎<br />
-    Programmed by chrix_pin 💻
-  </footer>
-
+  {% include 'footer.html' %}
   <script>
     const form = document.getElementById('meaningForm');
     const input = document.getElementById('wordInput');

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Us - Dictex</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='nav.css') }}">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f5f7fa;
+      color: #333;
+      margin: 0; padding: 0;
+    }
+    .about-container {
+      max-width: 900px;
+      margin: 80px auto;
+      background: white;
+      padding: 40px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      border-radius: 12px;
+      line-height: 1.6;
+    }
+    h1 {
+      color: #007BFF;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+    p {
+      font-size: 1.15rem;
+      margin-bottom: 20px;
+    }
+    .highlight {
+      color: #0056b3;
+      font-weight: 600;
+    }
+    @media (max-width: 600px) {
+      .about-container {
+        margin: 40px 20px;
+        padding: 30px 20px;
+      }
+    }
+    
+  </style>
+
+</head>
+<body>
+ {% include 'navbar.html' %}
+  <div class="about-container">
+    <h1>About Dictex</h1>
+    <p>
+      Welcome to <span class="highlight">Dictex</span>, your smart and reliable companion for language and text mastery.
+      Dictex is designed to simplify and enrich your understanding of words, offering precise explanations and contextual insights.
+    </p>
+    <p>
+      In a world full of endless words, we believe <span class="highlight">clarity</span> is power. Whether you're a student, developer, or curious learner,
+      Dictex empowers you to unlock the full potential of language with an intuitive and easy-to-use platform.
+    </p>
+    <p>
+      Our goal is to help you <span class="highlight">explore, learn, and grow</span> through detailed definitions, real-life usage examples, and clear explanations,
+      making every word meaningful and memorable.
+    </p>
+    <p>
+      Built with modern technology and a passion for education, Dictex is here to support your journey towards better communication,
+      learning, and software development skills.
+    </p>
+    <p>
+      Join us, and let's make words work for you!
+    </p>
+  </div>
+</body>
+</html>

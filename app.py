@@ -21,6 +21,13 @@ def index():
     # Serve your main HTML page (you will place your HTML here or in templates folder)
     return render_template('index.html')
 
+
+@app.route('/about')
+def indx():
+    # Serve your main HTML page (you will place your HTML here or in templates folder)
+    return render_template('aboutus.html')
+
+
 @app.route('/meanings', methods=['POST'])
 def meanings():
     data = request.get_json()
