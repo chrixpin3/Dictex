@@ -1,6 +1,8 @@
 
 nav {
       position: fixed;
+      border: 1px solid green;
+      border-radius: 10px;
       top: 0;
       left: 0;
       width: 5cm;
