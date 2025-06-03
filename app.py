@@ -4,7 +4,6 @@ from nltk.corpus import wordnet
 
 app = Flask(__name__)
 
-# Make sure wordnet is downloaded (run once)
 nltk.download('wordnet', quiet=True)
 
 def get_meanings(word):
